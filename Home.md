@@ -4,6 +4,7 @@ Welcome to the pdf_reader_demo wiki!
 
 ### Full List
 https://github.com/pdfliberation/knowledge/blob/master/Resources.md
+https://github.com/pdfliberation
 
 ### Ruby
 1. https://github.com/yob/pdf-reader
