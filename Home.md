@@ -17,7 +17,7 @@ https://hackpad.com/PDF-Liberation-Hackathon-RoegEpdwJKE
 
 ### Java
 1. http://tika.apache.org
-2. http://pdfbox.apache.org
+2. **http://pdfbox.apache.org**
 3. http://stackoverflow.com/questions/583615/pdf-to-text-tool-or-java-library
 4. http://itextpdf.com - Commercial
 
