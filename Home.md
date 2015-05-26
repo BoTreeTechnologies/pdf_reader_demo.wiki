@@ -29,3 +29,9 @@ https://hackpad.com/PDF-Liberation-Hackathon-RoegEpdwJKE
 
 ### Command Line
 1. [pdftotext](http://askubuntu.com/questions/52040/is-there-a-better-pdf-to-text-converter-than-pdftotext)
+
+### Stack Overflow
+1. http://unix.stackexchange.com/questions/4759/is-there-some-sort-of-pdf-to-text-converter
+2. http://stackoverflow.com/questions/6999889/how-to-extract-text-from-the-pdf-document
+3. http://stackoverflow.com/questions/5725278/python-help-using-pdfminer-as-a-library
+4. http://stackoverflow.com/questions/6451626/how-do-i-convert-a-pdf-to-text-so-i-can-parse-that-text-with-php
