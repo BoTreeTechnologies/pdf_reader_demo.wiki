@@ -36,3 +36,4 @@ https://hackpad.com/PDF-Liberation-Hackathon-RoegEpdwJKE
 2. http://stackoverflow.com/questions/6999889/how-to-extract-text-from-the-pdf-document
 3. http://stackoverflow.com/questions/5725278/python-help-using-pdfminer-as-a-library
 4. http://stackoverflow.com/questions/6451626/how-do-i-convert-a-pdf-to-text-so-i-can-parse-that-text-with-php
+5. http://stackoverflow.com/questions/1900423/what-is-a-good-pdf-to-html-converter-for-ruby-on-rails
