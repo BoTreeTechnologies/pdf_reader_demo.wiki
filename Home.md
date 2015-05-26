@@ -28,7 +28,7 @@ https://hackpad.com/PDF-Liberation-Hackathon-RoegEpdwJKE
 4. http://www.garysieling.com/blog/parsing-pdfs-at-scale-with-node-js-pdf-js-and-lunr-js
 
 ### Command Line
-1. [pdftotext](http://askubuntu.com/questions/52040/is-there-a-better-pdf-to-text-converter-than-pdftotext)
+1. **[pdftotext](http://askubuntu.com/questions/52040/is-there-a-better-pdf-to-text-converter-than-pdftotext)**
 2. [ebook-convert](http://manual.calibre-ebook.com/cli/ebook-convert.html#txt-output-options)
 
 ### Stack Overflow
