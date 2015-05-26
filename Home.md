@@ -29,6 +29,7 @@ https://hackpad.com/PDF-Liberation-Hackathon-RoegEpdwJKE
 
 ### Command Line
 1. [pdftotext](http://askubuntu.com/questions/52040/is-there-a-better-pdf-to-text-converter-than-pdftotext)
+2. [ebook-convert](http://manual.calibre-ebook.com/cli/ebook-convert.html#txt-output-options)
 
 ### Stack Overflow
 1. http://unix.stackexchange.com/questions/4759/is-there-some-sort-of-pdf-to-text-converter
