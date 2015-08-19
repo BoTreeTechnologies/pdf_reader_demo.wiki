@@ -11,3 +11,9 @@
 * Omniauth wordpress strategy: https://github.com/elrosa/omniauth-wordpress
 * JSON REST API: http://www.sitepoint.com/wordpress-json-rest-api/
 
+
+#### Check Connection to Wordpress using [rubypress](https://github.com/zachfeldman/rubypress)
+```
+pry$  wp = Rubypress::Client.new({ host: '127.0.1.1', username:  ENV['USERNAME'], password: ENV['PASSWORD'], path: '/xmlrpc.php' })
+pry$ wp.getOptions
+``` 
